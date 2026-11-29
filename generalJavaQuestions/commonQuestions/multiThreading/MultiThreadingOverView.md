@@ -110,7 +110,7 @@
 A core can sometimes expose multiple **hardware execution contexts** using:
 
 * Intel → **Hyper-Threading**
-* AMD → **SMT**
+* AMD → **SMT** (simultaneous multithreading)
 
 Example:
 
