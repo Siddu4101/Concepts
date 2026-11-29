@@ -178,15 +178,15 @@ The OS decides **when and where** a thread runs.
 ---
 ## 🪶 Java Virtual Threads & Carrier Threads
 
-
+Software Thread/Platform Thread/Carrier Thread -> all are managed at jvm level
 ## 🧩 1. The Basic Idea
 
 ```text
-🪶 Virtual Thread
+🪶 Virtual Thread (can have multiple: 1(carrier))
        │
        │ mounted on
        ▼
-🚗 Carrier Thread
+🚗 Carrier Thread (backed by os thread 1:1)
        │
        ▼
 ⚙️ OS Scheduler
@@ -199,7 +199,7 @@ The OS decides **when and where** a thread runs.
 
 > **Virtual Thread = Task**
 >
-> **Carrier Thread = Platform thread that executes the task**
+> **Carrier Thread = Platform thread mounts the virtual thread and carries for execution of the task**
 
 ---
 
@@ -228,7 +228,7 @@ They are designed especially for applications with many **I/O-bound tasks**.
 
 ---
 
-## 🚗 3. Carrier Thread
+## 🚗 3. Carrier Thread(limited number of threads)
 
 A **carrier thread** is a **platform/OS thread** used by the JVM to execute a virtual thread.
 
@@ -316,7 +316,7 @@ OS / Platform Thread
 CPU
 ```
 
-Roughly:
+Roughly: (1:1)
 
 ```text
 100 Java Threads
@@ -324,7 +324,7 @@ Roughly:
 ~100 OS Threads
 ```
 
-### Virtual Threads
+### Virtual Threads (multi:1)
 
 ```text
 100,000 Virtual Threads
@@ -443,7 +443,7 @@ Carrier Threads execute on CPU
 * **🚗 Carrier threads = execution mechanism**
 * **🧠 CPU cores = actual hardware parallelism**
 
-
+![Java Threads Hierarchy Infographic](code/Java%20Threads%20Hierarchy%20Infographic.png)
 ---
 
 ---
