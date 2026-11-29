@@ -15,9 +15,10 @@ class ViaThreadClass extends Thread{
         log.info("This is the task executed by Thread extended class, Thread name {} ",Thread.currentThread().getName());
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InterruptedException {
         ViaThreadClass viaThreadClass = new ViaThreadClass();
         viaThreadClass.start();
+        viaThreadClass.join(); /*This makes main thread(caller thread) to wait until the viaThreadClass completes it's task */
 
         /*with single runnable impl class u can create n threads but this is not true when u have thread extended class everytime u need new instance for the new thread entry*/
         /* viaThreadClass.start(); --> illegalThreadState exception can't run same thread > 1 */
