@@ -1,12 +1,37 @@
 # Concepts
 
-## Table of content
-### [📚 Java Streams Basics](streams/README.md)
+A collection of Java, Spring Boot, concurrency, and network learning notes.
 
-<details>
-  <summary><strong>🙋 Java Generic Questions</strong></summary>
+## 📚 Table of Contents
 
-  1. [🔗 Comparator vs Comparable](generalJavaQuestions/comparatorAndComparable/README.md)
-  2. [🧩 Interfaces, Abstract Classes, and Functional Interfaces](generalJavaQuestions/interfaceAbstractClassFunctionalInterface/README.md)
-  3. [🛡️ Creation of Immutable class in Java](generalJavaQuestions/ImmutableClass/README.md)
-</details>
+### ☕ Java Fundamentals
+
+- [📚 OOP Concepts](generalJavaQuestions/commonQuestions/OopsConcepts.md)
+- [🔗 Comparator vs Comparable](generalJavaQuestions/comparatorAndComparable/README.md)
+- [🧩 Interfaces, Abstract Classes, and Functional Interfaces](generalJavaQuestions/interfaceAbstractClassFunctionalInterface/README.md)
+- [🛡️ Immutable Classes](generalJavaQuestions/ImmutableClass/README.md)
+- [🔤 String vs StringBuilder vs StringBuffer](generalJavaQuestions/commonQuestions/StringStringBuilderStringBuffer.md)
+- [🧱 Design Principles](generalJavaQuestions/commonQuestions/DesignPrinciples.md)
+
+### 🧰 Java Collections and Memory
+
+- [📚 Java Collections Framework](generalJavaQuestions/commonQuestions/CollectionFrameWork.md)
+- [🗺️ HashMap Internal Working](generalJavaQuestions/commonQuestions/HashMapInternalWorking.md)
+- [🧠 Java Memory Management and Garbage Collection](generalJavaQuestions/commonQuestions/JavaMemoryManagementAndGC.md)
+
+### 🌊 Java Streams
+
+- [📚 Java Streams Basics](streams/README.md)
+
+### 🧵 Multithreading
+
+- [🧵 Java Multithreading](generalJavaQuestions/commonQuestions/multiThreading/README.md)
+
+### 🌱 Spring Boot
+
+- [🌱 Spring Boot Transactions](generalJavaQuestions/commonQuestions/TransactionInSpringBoot.md)
+
+### 🌐 Network
+
+- [🌐 Network Concepts](generalJavaQuestions/commonQuestions/network/README.md)
+- [🔐 HTTPS, TLS & Digital Certificates](generalJavaQuestions/commonQuestions/network/tlsWorking/HowTLSWorks.md)
